@@ -32,4 +32,5 @@
 - macOS (Apple Silicon), Docker Engine у [Colima](https://github.com/abiosoft/colima), Docker Compose
 - Kubernetes: `minikube` (драйвер `docker`), `kubectl`
 
-Образи для Kubernetes передаються в кластер командою `minikube image load ІМ'Я:ТЕГ`.
+Образи розділів 12–15 передаються в кластер командою `minikube image load ІМ'Я:ТЕГ`.
+Образи розділів 2 і 9 опубліковано на Docker Hub: [hub.docker.com/u/olenakpi41](https://hub.docker.com/u/olenakpi41).
