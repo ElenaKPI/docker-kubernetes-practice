@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: tasks
-          image: DOCKER_ID/kub-demo-tasks:latest
-          imagePullPolicy: Always
+          image: kub-demo-tasks:latest
+          imagePullPolicy: IfNotPresent
           env:
             - name: AUTH_ADDRESS
               value: 'auth-service.default'

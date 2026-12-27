@@ -21,8 +21,8 @@ spec:
     spec:
       containers:
         - name: second-node
-          image: DOCKER_ID/kub-first-app:2
-          imagePullPolicy: Always
+          image: kub-first-app:2
+          imagePullPolicy: IfNotPresent
           livenessProbe:
             httpGet:
               path: /

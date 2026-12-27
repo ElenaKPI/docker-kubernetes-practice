@@ -15,8 +15,8 @@ spec:
     spec:
       containers:
         - name: users
-          image: DOCKER_ID/kub-demo-users:latest
-          imagePullPolicy: Always
+          image: kub-demo-users:latest
+          imagePullPolicy: IfNotPresent
           env:
             - name: AUTH_ADDRESS
               # варіант А: IP-адреса сервісу (kubectl get services)

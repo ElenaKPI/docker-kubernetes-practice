@@ -27,8 +27,8 @@ spec:
     spec:
       containers:
         - name: auth-api
-          image: DOCKER_ID/kub-dep-auth:latest
-          imagePullPolicy: Always
+          image: kub-dep-auth:latest
+          imagePullPolicy: IfNotPresent
           env:
             - name: TOKEN_KEY
               value: 'shouldbeverysecure'

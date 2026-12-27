@@ -28,8 +28,8 @@ spec:
     spec:
       containers:
         - name: tasks-api
-          image: DOCKER_ID/kub-dep-tasks:latest
-          imagePullPolicy: Always
+          image: kub-dep-tasks:latest
+          imagePullPolicy: IfNotPresent
           env:
             - name: MONGODB_CONNECTION_URI
               value: 'mongodb://mongodb-service.default:27017/tasks'

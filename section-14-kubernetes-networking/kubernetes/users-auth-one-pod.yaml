@@ -16,11 +16,11 @@ spec:
     spec:
       containers:
         - name: users
-          image: DOCKER_ID/kub-demo-users:latest
-          imagePullPolicy: Always
+          image: kub-demo-users:latest
+          imagePullPolicy: IfNotPresent
           env:
             - name: AUTH_ADDRESS
               value: localhost
         - name: auth
-          image: DOCKER_ID/kub-demo-auth:latest
-          imagePullPolicy: Always
+          image: kub-demo-auth:latest
+          imagePullPolicy: IfNotPresent

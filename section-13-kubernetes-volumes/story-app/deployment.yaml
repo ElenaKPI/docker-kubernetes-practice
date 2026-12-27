@@ -1,3 +1,4 @@
+# Крок 4: постійний том через заявку (PVC) + змінна оточення з ConfigMap
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -14,11 +15,11 @@ spec:
     spec:
       containers:
         - name: story
-          image: DOCKER_ID/kub-data-demo:2
-          imagePullPolicy: Always
+          image: kub-data-demo:1
+          imagePullPolicy: IfNotPresent
           env:
             - name: STORY_FOLDER
-              # value: 'story'
+              # значення можна було б задати прямо тут: value: 'story'
               valueFrom:
                 configMapKeyRef:
                   name: data-store-env
@@ -28,12 +29,5 @@ spec:
               name: story-volume
       volumes:
         - name: story-volume
-          # Варіант 1 — emptyDir: том живе, доки живе под
-          # emptyDir: {}
-          # Варіант 2 — hostPath: тека на вузлі (лише для одного вузла)
-          # hostPath:
-          #   path: /data
-          #   type: DirectoryOrCreate
-          # Варіант 3 — постійний том через заявку (PVC)
           persistentVolumeClaim:
             claimName: host-pvc
