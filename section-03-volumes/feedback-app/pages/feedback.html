@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Відгук</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h2>Ваш відгук</h2>
+        <form action="/create" method="POST">
+          <div class="form-control">
+            <label for="title">Заголовок</label>
+            <input type="text" id="title" name="title" />
+          </div>
+          <div class="form-control">
+            <label for="text">Текст відгуку</label>
+            <textarea name="text" id="text" rows="10"></textarea>
+          </div>
+          <button>Зберегти</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

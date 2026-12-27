@@ -1,0 +1,10 @@
+{
+  "name": "kub-dep-tasks",
+  "version": "1.0.0",
+  "description": "Tasks API: завдання користувача, MongoDB (розділ 15, challenge)",
+  "main": "tasks-app.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}

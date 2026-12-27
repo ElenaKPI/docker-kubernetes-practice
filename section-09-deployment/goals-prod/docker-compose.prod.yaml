@@ -1,0 +1,36 @@
+# Продакшен-варіант застосунку «Цілі курсу»:
+#  - код скопійовано в образи (жодних bind mount);
+#  - фронтенд зібрано багатоетапним Dockerfile і роздає nginx;
+#  - образи мають теги Docker Hub, тож їх можна завантажити на будь-який сервер.
+services:
+  mongodb:
+    image: 'mongo:7'
+    volumes:
+      - data:/data/db
+    env_file:
+      - ./env/mongo.env
+
+  backend:
+    image: ${DOCKER_ID:-local}/goals-backend:latest
+    build:
+      context: ../../section-05-multi-container/backend
+      dockerfile: ../../section-09-deployment/goals-prod/backend.Dockerfile
+    ports:
+      - '80:80'
+    env_file:
+      - ./env/backend.env
+    depends_on:
+      - mongodb
+
+  frontend:
+    image: ${DOCKER_ID:-local}/goals-frontend:latest
+    build:
+      context: ../../section-05-multi-container/frontend
+      dockerfile: ../../section-09-deployment/goals-prod/frontend.Dockerfile
+    ports:
+      - '3000:80'
+    depends_on:
+      - backend
+
+volumes:
+  data:

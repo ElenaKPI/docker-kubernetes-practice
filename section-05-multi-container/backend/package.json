@@ -1,0 +1,17 @@
+{
+  "name": "goals-backend",
+  "version": "1.0.0",
+  "description": "REST API для списку цілей (розділ 5)",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon -L app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

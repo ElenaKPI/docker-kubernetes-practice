@@ -1,0 +1,9 @@
+{
+  "name": "docker-goal-app",
+  "version": "1.0.0",
+  "description": "Застосунок «Моя навчальна ціль» (розділ 2)",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "favorites-app",
+  "version": "1.0.0",
+  "description": "Улюблені фільми та персонажі: демонстрація мереж Docker (розділ 4)",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}

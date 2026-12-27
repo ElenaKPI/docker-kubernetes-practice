@@ -1,0 +1,9 @@
+{
+  "name": "first-demo",
+  "version": "1.0.0",
+  "description": "Перший застосунок у контейнері (розділ 1)",
+  "main": "app.mjs",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

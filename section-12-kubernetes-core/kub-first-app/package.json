@@ -1,0 +1,9 @@
+{
+  "name": "kub-first-app",
+  "version": "1.0.0",
+  "description": "Перший застосунок у Kubernetes (розділ 12)",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

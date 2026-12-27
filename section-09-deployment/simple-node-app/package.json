@@ -1,0 +1,9 @@
+{
+  "name": "deployment-example-1",
+  "version": "1.0.0",
+  "description": "Простий застосунок для розгортання (розділ 9)",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

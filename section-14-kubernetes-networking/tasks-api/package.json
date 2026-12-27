@@ -1,0 +1,9 @@
+{
+  "name": "kub-demo-tasks",
+  "version": "1.0.0",
+  "description": "Tasks API (розділ 14)",
+  "main": "tasks-app.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

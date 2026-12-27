@@ -1,0 +1,26 @@
+# Крок 1: два контейнери в ОДНОМУ поді.
+# Контейнери одного пода спілкуються через localhost.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: users-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: users
+  template:
+    metadata:
+      labels:
+        app: users
+    spec:
+      containers:
+        - name: users
+          image: DOCKER_ID/kub-demo-users:latest
+          imagePullPolicy: Always
+          env:
+            - name: AUTH_ADDRESS
+              value: localhost
+        - name: auth
+          image: DOCKER_ID/kub-demo-auth:latest
+          imagePullPolicy: Always

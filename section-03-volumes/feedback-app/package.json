@@ -1,0 +1,15 @@
+{
+  "name": "data-volume-example",
+  "version": "1.0.0",
+  "description": "Застосунок для відгуків: демонстрація томів (розділ 3)",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon -L server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

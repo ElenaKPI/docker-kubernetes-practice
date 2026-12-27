@@ -1,0 +1,9 @@
+{
+  "name": "kub-demo-users",
+  "version": "1.0.0",
+  "description": "Users API (розділ 14)",
+  "main": "users-app.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

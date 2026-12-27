@@ -1,0 +1,10 @@
+{
+  "name": "kub-dep-users",
+  "version": "1.0.0",
+  "description": "Users API: реєстрація та вхід, MongoDB (розділ 15)",
+  "main": "users-app.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}

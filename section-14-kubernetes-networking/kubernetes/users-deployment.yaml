@@ -1,0 +1,26 @@
+# Крок 2: Users API — окремий Deployment, Auth API винесено у свій под
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: users-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: users
+  template:
+    metadata:
+      labels:
+        app: users
+    spec:
+      containers:
+        - name: users
+          image: DOCKER_ID/kub-demo-users:latest
+          imagePullPolicy: Always
+          env:
+            - name: AUTH_ADDRESS
+              # варіант А: IP-адреса сервісу (kubectl get services)
+              # value: "10.99.104.252"
+              # варіант Б: автоматична змінна AUTH_SERVICE_SERVICE_HOST
+              # варіант В (найзручніший): DNS-ім'я <сервіс>.<простір імен>
+              value: 'auth-service.default'

@@ -1,0 +1,11 @@
+{
+  "name": "kub-dep-auth",
+  "version": "1.0.0",
+  "description": "Auth API: хешування паролів і JWT (розділ 15)",
+  "main": "auth-app.js",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

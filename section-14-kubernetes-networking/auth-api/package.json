@@ -1,0 +1,9 @@
+{
+  "name": "kub-demo-auth",
+  "version": "1.0.0",
+  "description": "Auth API (розділ 14)",
+  "main": "auth-app.js",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

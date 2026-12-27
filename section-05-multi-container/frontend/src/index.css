@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html { font-family: sans-serif; }
+body { margin: 0; background: #f6f3fa; }
+#root { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1.5rem;
+}
+h2 { margin-top: 0; color: #2f005a; }
+label { display: block; font-weight: bold; margin-bottom: 0.5rem; }
+input { display: block; width: 100%; font: inherit; padding: 0.4rem; margin-bottom: 0.75rem; }
+button {
+  font: inherit; cursor: pointer; color: white;
+  background: #2f005a; border: 1px solid #2f005a;
+  padding: 0.5rem 1.5rem; border-radius: 4px;
+}
+ul { list-style: none; margin: 0; padding: 0; }
+li.goal {
+  padding: 0.75rem 1rem; margin: 0.5rem 0; cursor: pointer;
+  border: 1px solid #c9b8e0; border-radius: 6px;
+}
+li.goal:hover { background: #efe6fb; }
+.error { background: #ffe3e3; color: #8a0000; padding: 0.75rem 1rem; border-radius: 6px; }

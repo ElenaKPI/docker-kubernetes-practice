@@ -1,0 +1,13 @@
+# Локальний аналог тому EFS із курсу: заявка на постійний том
+# (у minikube том створюється динамічно класом зберігання «standard»).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: users-logs-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: standard
+  resources:
+    requests:
+      storage: 1Gi

@@ -1,0 +1,11 @@
+# Спочатку — звичний запуск через Docker Compose з іменованим томом
+services:
+  stories:
+    build: .
+    volumes:
+      - stories:/app/story
+    ports:
+      - 3000:3000
+
+volumes:
+  stories:

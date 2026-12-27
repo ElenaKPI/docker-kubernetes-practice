@@ -1,0 +1,42 @@
+# Той самий застосунок із трьох контейнерів (розділ 5),
+# але описаний одним файлом замість довгих команд docker run.
+services:
+  mongodb:
+    image: 'mongo:7'
+    volumes:
+      - data:/data/db
+    env_file:
+      - ./env/mongo.env
+
+  backend:
+    build: ../section-05-multi-container/backend
+    # розгорнута форма:
+    # build:
+    #   context: ../section-05-multi-container/backend
+    #   dockerfile: Dockerfile
+    ports:
+      - '80:80'
+    volumes:
+      - logs:/app/logs
+      - ../section-05-multi-container/backend:/app
+      - /app/node_modules
+    env_file:
+      - ./env/backend.env
+    depends_on:
+      - mongodb
+
+  frontend:
+    build: ../section-05-multi-container/frontend
+    ports:
+      - '3000:3000'
+    volumes:
+      - ../section-05-multi-container/frontend/src:/app/src
+    stdin_open: true
+    tty: true
+    depends_on:
+      - backend
+
+# іменовані томи обов'язково оголошуються на верхньому рівні
+volumes:
+  data:
+  logs:
